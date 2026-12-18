@@ -93,6 +93,9 @@ struct ProjectsView: View {
                 // دورلي — البطاقة الكبيرة الحيّة
                 NavigationLink { DawwirliHome() } label: { DawwirliCard() }.buttonStyle(.plain)
 
+                // إيزي بلير برو + إكسابوكس + خطوط برق
+                NavigationLink { EPGate() } label: { EPCard() }.buttonStyle(.plain)
+
                 Text("مشاريع ثانية").font(.cairo(17, .heavy)).foregroundStyle(ST.tx).padding(.top, 8)
                 LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
                     ForEach(others) { p in
