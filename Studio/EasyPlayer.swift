@@ -312,7 +312,7 @@ struct EPLineRow: View {
     }
 }
 
-func epCustomerText(_ L: J, _ m: EPModel) -> String {
+@MainActor func epCustomerText(_ L: J, _ m: EPModel) -> String {
     var dns = jstr(m.me, "dns")
     if !dns.isEmpty && !dns.hasPrefix("http") { dns = "http://" + dns }
     var t = "أهلًا 🌟 اشتراكك جاهز\n\n"
